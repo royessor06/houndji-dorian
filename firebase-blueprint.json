@@ -1,0 +1,314 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted administrator account allowed to manage website content.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "addedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "addedBy", "createdAt"]
+    },
+    "ProfileConfig": {
+      "title": "ProfileConfig",
+      "description": "Public professional biography, headline, distinction, portrait and CV links.",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "maxLength": 140 },
+        "displayName": { "type": "string", "maxLength": 100 },
+        "titleFr": { "type": "string", "maxLength": 160 },
+        "titleEn": { "type": "string", "maxLength": 160 },
+        "distinctionFr": { "type": "string", "maxLength": 180 },
+        "distinctionEn": { "type": "string", "maxLength": 180 },
+        "headlineFr": { "type": "string", "maxLength": 200 },
+        "headlineEn": { "type": "string", "maxLength": 200 },
+        "heroSummaryFr": { "type": "string", "maxLength": 600 },
+        "heroSummaryEn": { "type": "string", "maxLength": 600 },
+        "bioFr": { "type": "string", "maxLength": 4000 },
+        "bioEn": { "type": "string", "maxLength": 4000 },
+        "location": { "type": "string", "maxLength": 120 },
+        "portraitUrl": { "type": "string", "maxLength": 600 },
+        "cvUrl": { "type": "string", "maxLength": 600 },
+        "cvLabel": { "type": "string", "maxLength": 140 },
+        "highlightsFr": { "type": "array", "description": "Up to 12 concise profile strengths" },
+        "highlightsEn": { "type": "array", "description": "Up to 12 concise profile strengths" },
+        "languages": { "type": "array", "description": "Up to 10 language entries" },
+        "interestsFr": { "type": "string", "maxLength": 300 },
+        "interestsEn": { "type": "string", "maxLength": 300 },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["fullName", "displayName", "titleFr", "headlineFr", "bioFr", "location", "cvUrl", "updatedAt", "updatedBy"]
+    },
+    "SiteSettings": {
+      "title": "SiteSettings",
+      "description": "Public contact info, social links, SEO metadata and footer settings.",
+      "type": "object",
+      "properties": {
+        "siteName": { "type": "string", "maxLength": 100 },
+        "contactEmail": { "type": "string", "maxLength": 200 },
+        "contactPhone": { "type": "string", "maxLength": 60 },
+        "showPhonePublicly": { "type": "boolean" },
+        "locationLabel": { "type": "string", "maxLength": 140 },
+        "linkedinUrl": { "type": "string", "maxLength": 400 },
+        "githubUrl": { "type": "string", "maxLength": 400 },
+        "xUrl": { "type": "string", "maxLength": 400 },
+        "seoTitle": { "type": "string", "maxLength": 120 },
+        "seoDescription": { "type": "string", "maxLength": 280 },
+        "footerNoteFr": { "type": "string", "maxLength": 300 },
+        "footerNoteEn": { "type": "string", "maxLength": 300 },
+        "showDataLabOnHome": { "type": "boolean" },
+        "showBlogOnHome": { "type": "boolean" },
+        "showProjectsOnHome": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["siteName", "contactEmail", "locationLabel", "seoTitle", "seoDescription", "updatedAt", "updatedBy"]
+    },
+    "Experience": {
+      "title": "Experience",
+      "description": "Education, professional experience, or leadership entry.",
+      "type": "object",
+      "properties": {
+        "kind": { "type": "string", "enum": ["education", "experience", "leadership"] },
+        "roleFr": { "type": "string", "maxLength": 200 },
+        "roleEn": { "type": "string", "maxLength": 200 },
+        "organization": { "type": "string", "maxLength": 220 },
+        "department": { "type": "string", "maxLength": 220 },
+        "location": { "type": "string", "maxLength": 140 },
+        "periodLabel": { "type": "string", "maxLength": 100 },
+        "summaryFr": { "type": "string", "maxLength": 600 },
+        "summaryEn": { "type": "string", "maxLength": 600 },
+        "bulletsFr": { "type": "array", "description": "Up to 12 concise bullet points" },
+        "bulletsEn": { "type": "array", "description": "Up to 12 concise bullet points" },
+        "distinction": { "type": "string", "maxLength": 200 },
+        "order": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["kind", "roleFr", "organization", "periodLabel", "order", "createdAt", "updatedAt", "updatedBy"]
+    },
+    "SkillGroup": {
+      "title": "SkillGroup",
+      "description": "Categorized technical and methodological skills without arbitrary percentages.",
+      "type": "object",
+      "properties": {
+        "categoryFr": { "type": "string", "maxLength": 140 },
+        "categoryEn": { "type": "string", "maxLength": 140 },
+        "descriptionFr": { "type": "string", "maxLength": 400 },
+        "descriptionEn": { "type": "string", "maxLength": 400 },
+        "items": { "type": "array", "description": "Up to 25 skill items" },
+        "order": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["categoryFr", "items", "order", "createdAt", "updatedAt", "updatedBy"]
+    },
+    "Certification": {
+      "title": "Certification",
+      "description": "Verified certification or language test credential.",
+      "type": "object",
+      "properties": {
+        "institution": { "type": "string", "maxLength": 180 },
+        "title": { "type": "string", "maxLength": 220 },
+        "detail": { "type": "string", "maxLength": 220 },
+        "year": { "type": "string", "maxLength": 40 },
+        "credentialUrl": { "type": "string", "maxLength": 500 },
+        "order": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" },
+        "updatedBy": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["institution", "title", "order", "createdAt", "updatedAt", "updatedBy"]
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Portfolio project case study created and managed by admin.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "maxLength": 140, "pattern": "^[a-z0-9\\-]+$" },
+        "title": { "type": "string", "maxLength": 180 },
+        "shortDescription": { "type": "string", "maxLength": 420 },
+        "category": { "type": "string", "maxLength": 80 },
+        "technologies": { "type": "array", "description": "Up to 20 tool labels" },
+        "coverImageUrl": { "type": "string", "maxLength": 600 },
+        "publicationDate": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["draft", "published"] },
+        "featured": { "type": "boolean" },
+        "order": { "type": "number" },
+        "overview": { "type": "string", "maxLength": 4000 },
+        "context": { "type": "string", "maxLength": 4000 },
+        "objectives": { "type": "string", "maxLength": 3000 },
+        "methodology": { "type": "string", "maxLength": 5000 },
+        "dataAnalysis": { "type": "string", "maxLength": 5000 },
+        "results": { "type": "string", "maxLength": 4000 },
+        "keyInsights": { "type": "string", "maxLength": 3000 },
+        "conclusion": { "type": "string", "maxLength": 3000 },
+        "externalUrl": { "type": "string", "maxLength": 500 },
+        "reportPdfUrl": { "type": "string", "maxLength": 600 },
+        "galleryUrls": { "type": "array", "description": "Up to 12 supporting image URLs" },
+        "datasetId": { "type": "string", "maxLength": 128 },
+        "authorUid": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "shortDescription", "category", "status", "featured", "order", "authorUid", "createdAt", "updatedAt"]
+    },
+    "Article": {
+      "title": "Article",
+      "description": "Scientific or professional blog article with Markdown and math support.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "maxLength": 140, "pattern": "^[a-z0-9\\-]+$" },
+        "title": { "type": "string", "maxLength": 200 },
+        "excerpt": { "type": "string", "maxLength": 500 },
+        "content": { "type": "string", "maxLength": 60000 },
+        "category": { "type": "string", "maxLength": 80 },
+        "tags": { "type": "array", "description": "Up to 12 tags" },
+        "coverImageUrl": { "type": "string", "maxLength": 600 },
+        "authorName": { "type": "string", "maxLength": 140 },
+        "readingTimeMinutes": { "type": "number" },
+        "status": { "type": "string", "enum": ["draft", "scheduled", "published"] },
+        "featured": { "type": "boolean" },
+        "publishedAt": { "type": "string", "maxLength": 40 },
+        "scheduledFor": { "type": "string", "maxLength": 40 },
+        "seoTitle": { "type": "string", "maxLength": 140 },
+        "seoDescription": { "type": "string", "maxLength": 280 },
+        "embeddedDatasetId": { "type": "string", "maxLength": 128 },
+        "authorUid": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "excerpt", "content", "category", "status", "featured", "readingTimeMinutes", "authorName", "authorUid", "createdAt", "updatedAt"]
+    },
+    "DatasetConfig": {
+      "title": "DatasetConfig",
+      "description": "Uploaded or connected dataset configuration for the interactive Data Lab.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 160 },
+        "description": { "type": "string", "maxLength": 600 },
+        "sourceLabel": { "type": "string", "maxLength": 220 },
+        "sourceType": { "type": "string", "enum": ["static", "demonstration", "periodic", "realtime"] },
+        "chartType": { "type": "string", "enum": ["bar", "line", "area", "scatter", "composed"] },
+        "xKey": { "type": "string", "maxLength": 80 },
+        "yKeys": { "type": "array", "description": "Up to 6 numeric column names" },
+        "xLabel": { "type": "string", "maxLength": 100 },
+        "yLabel": { "type": "string", "maxLength": 100 },
+        "endpointUrl": { "type": "string", "maxLength": 500 },
+        "refreshSeconds": { "type": "number" },
+        "visibility": { "type": "string", "enum": ["public", "private"] },
+        "columns": { "type": "array", "description": "Up to 20 column names" },
+        "rows": { "type": "array", "description": "Up to 250 validated data records" },
+        "rowCount": { "type": "number" },
+        "lastDataUpdate": { "type": "string", "maxLength": 60 },
+        "ownerUid": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "description", "sourceLabel", "sourceType", "chartType", "xKey", "yKeys", "visibility", "rowCount", "ownerUid", "createdAt", "updatedAt"]
+    },
+    "MediaAsset": {
+      "title": "MediaAsset",
+      "description": "Metadata for uploaded or referenced images and PDF documents.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 180 },
+        "url": { "type": "string", "maxLength": 800 },
+        "storagePath": { "type": "string", "maxLength": 400 },
+        "mimeType": { "type": "string", "maxLength": 120 },
+        "sizeBytes": { "type": "number" },
+        "folder": { "type": "string", "enum": ["images", "documents", "portraits", "projets", "blog"] },
+        "altText": { "type": "string", "maxLength": 240 },
+        "uploadedBy": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "url", "mimeType", "sizeBytes", "folder", "uploadedBy", "createdAt"]
+    },
+    "ContactMessage": {
+      "title": "ContactMessage",
+      "description": "Consulting or collaboration inquiry submitted via the public contact form.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 140 },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "organization": { "type": "string", "maxLength": 160 },
+        "category": { "type": "string", "maxLength": 100 },
+        "subject": { "type": "string", "maxLength": 200 },
+        "message": { "type": "string", "maxLength": 4000 },
+        "status": { "type": "string", "enum": ["new", "read", "replied", "archived"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "email", "category", "subject", "message", "status", "createdAt"]
+    },
+    "ActivityLog": {
+      "title": "ActivityLog",
+      "description": "Recent administrative action displayed on the dashboard overview.",
+      "type": "object",
+      "properties": {
+        "action": { "type": "string", "maxLength": 220 },
+        "entityType": { "type": "string", "maxLength": 60 },
+        "entityId": { "type": "string", "maxLength": 140 },
+        "actorUid": { "type": "string", "maxLength": 128 },
+        "actorEmail": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["action", "entityType", "actorUid", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminUid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Registry of trusted admin UIDs."
+    },
+    "/siteConfig/profile": {
+      "schema": { "$ref": "#/entities/ProfileConfig" },
+      "description": "Public profile biography, headline, portrait and CV links."
+    },
+    "/siteConfig/settings": {
+      "schema": { "$ref": "#/entities/SiteSettings" },
+      "description": "Public site contact info, social links, SEO metadata and footer settings."
+    },
+    "/experiences/{experienceId}": {
+      "schema": { "$ref": "#/entities/Experience" },
+      "description": "Education, professional experiences, and leadership roles."
+    },
+    "/skills/{skillId}": {
+      "schema": { "$ref": "#/entities/SkillGroup" },
+      "description": "Categorized skills and software tools."
+    },
+    "/certifications/{certificationId}": {
+      "schema": { "$ref": "#/entities/Certification" },
+      "description": "Verified certifications and language credentials."
+    },
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Portfolio case studies; public read only when published."
+    },
+    "/articles/{articleId}": {
+      "schema": { "$ref": "#/entities/Article" },
+      "description": "Blog articles; public read only when published."
+    },
+    "/datasets/{datasetId}": {
+      "schema": { "$ref": "#/entities/DatasetConfig" },
+      "description": "Data Lab datasets; public read only when visibility is public."
+    },
+    "/media/{mediaId}": {
+      "schema": { "$ref": "#/entities/MediaAsset" },
+      "description": "Media library metadata for uploaded images and PDF reports."
+    },
+    "/contactMessages/{messageId}": {
+      "schema": { "$ref": "#/entities/ContactMessage" },
+      "description": "Publicly creatable contact inquiries strictly readable only by admins."
+    },
+    "/activityLogs/{logId}": {
+      "schema": { "$ref": "#/entities/ActivityLog" },
+      "description": "Administrative activity feed strictly restricted to admins."
+    }
+  }
+}

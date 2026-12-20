@@ -1,0 +1,1094 @@
+Franchement, là, on ne va pas créer un simple portfolio. 🔥
+
+On va concevoir une véritable plateforme professionnelle pour un statisticien d'excellence, avec une identité visuelle forte, des visualisations de données, un blog, une galerie de réalisations et un espace d'administration complet.
+
+J'ai analysé le CV de HOUNDJI Ronel Sègbedji Dorian. Son parcours mérite une présentation sérieuse :
+
+🎓 Diplômé en Statistiques Démographiques et Sociales à l'ENEAM, promotion 2026.
+🏆 Major de promotion 2026, selon tes indications.
+📊 Compétences en R, Python, SPSS, Stata, Excel et analyse statistique.
+💼 Expériences à la Loterie Nationale du Bénin et à la DGEOCS.
+📈 Consultant indépendant en traitement et analyse de données.
+🤝 Ancien Secrétaire Général de l'Association des Étudiants Statisticiens de l'ENEAM.
+
+Ma recommandation : un design inspiré des meilleurs portfolios de data scientists, des cabinets de conseil et des plateformes modernes de visualisation de données.
+
+Et surtout, aucune fonctionnalité d'intelligence artificielle inutile. On veut un produit robuste, élégant et fonctionnel.
+
+Google AI Studio permet désormais de développer des applications full-stack avec une partie serveur et des connexions à des bases de données externes. Cela correspond bien à notre ambition.
+
+🚀 PROMPT À ENVOYER À GOOGLE AI STUDIO
+
+Copie l'intégralité du prompt ci-dessous et joins le CV.
+
+PROJET : RONEL DORIAN | PORTFOLIO PROFESSIONNEL
+ACT AS A WORLD-CLASS SENIOR FULL-STACK ENGINEER,
+CREATIVE DIRECTOR, UI/UX DESIGNER AND SOFTWARE ARCHITECT
+WITH 10+ YEARS OF EXPERIENCE BUILDING PREMIUM DIGITAL
+EXPERIENCES.
+
+PROJECT:
+Build an exceptional, production-oriented personal portfolio
+and professional publishing platform for:
+
+HOUNDJI Ronel Sègbedji Dorian
+
+Statistician | Data Analyst | Statistical Consultant
+Valedictorian, ENEAM Class of 2026 (provided by the client)
+
+IMPORTANT:
+The attached CV is the primary factual source.
+
+Extract and organize all relevant professional information
+from the CV without fabricating achievements, projects,
+statistics, awards or experience.
+
+Any missing information must remain editable through
+the administration dashboard.
+
+==================================================
+1. PRODUCT VISION
+==================================================
+
+This must NOT look like a generic AI-generated website.
+
+I want an exceptionally polished digital experience
+that feels designed and engineered by an experienced
+professional team.
+
+The website must communicate:
+
+- Intelligence
+- Scientific rigor
+- Statistical expertise
+- Precision
+- Professional excellence
+- Academic achievement
+- Innovation
+- Credibility
+- Attention to detail
+
+The website should position Ronel Dorian as a highly
+promising statistician and data professional.
+
+This is not merely an online CV.
+
+It is a premium personal brand platform combining:
+
+1. Professional portfolio
+2. Interactive data visualizations
+3. Project case studies
+4. Scientific and professional blog
+5. Professional experience
+6. Certifications and qualifications
+7. Contact and consulting opportunities
+8. Secure content management dashboard
+
+Every section should have a clear purpose.
+
+==================================================
+2. VISUAL DESIGN DIRECTION
+==================================================
+
+DESIGN PHILOSOPHY:
+
+Premium editorial design meets modern data visualization.
+
+Create a visual identity that feels sophisticated,
+modern, refined and distinctive.
+
+Avoid:
+
+- Generic SaaS templates
+- Excessive gradients
+- Random decorative elements
+- Overused AI-style illustrations
+- Excessive glassmorphism
+- Unnecessary animations
+- Generic dashboard widgets
+- Giant empty sections
+- Repetitive card-based layouts
+- Fake statistical information
+
+PREFERRED COLOR PALETTE:
+
+Background: #080D19
+Secondary Background: #111827
+Primary Accent: #38BDF8
+Secondary Accent: #14B8A6
+Primary Text: #F8FAFC
+Secondary Text: #94A3B8
+
+These colors are a starting direction, not a rigid constraint.
+
+Use contrast, typography and spacing to establish hierarchy.
+
+TYPOGRAPHY:
+
+Use a deliberate premium typography system.
+
+Suggested pairing:
+
+- Space Grotesk or Satoshi for headings
+- Inter for body text
+- JetBrains Mono for statistical labels
+
+The typography should feel accurate, intentional
+and professional.
+
+LAYOUT:
+
+- Strong editorial grid
+- Excellent spacing
+- Elegant section transitions
+- Refined borders
+- Carefully controlled shadows
+- Responsive composition
+- High-quality micro-interactions
+
+Support both dark and light modes.
+
+The dark theme should be especially polished.
+
+==================================================
+3. HERO SECTION
+==================================================
+
+The first screen must create an immediate impression.
+
+It should establish Ronel's identity clearly.
+
+Main heading:
+
+"HOUNDJI Ronel Dorian"
+
+Professional positioning:
+
+"Statisticien | Data Analyst | Consultant"
+
+Include a prominent but elegant distinction:
+
+"Major de promotion 2026 — ENEAM"
+
+Use the verified program and institutional information
+from the attached CV.
+
+Suggested headline:
+
+"Transformer les données en décisions éclairées."
+
+Supporting description:
+
+A concise, compelling introduction emphasizing
+statistical analysis, data reliability and evidence-based
+decision-making.
+
+Do not exaggerate professional experience.
+
+PRIMARY ACTIONS:
+
+- Découvrir mes projets
+- Explorer mon parcours
+- Me contacter
+- Télécharger mon CV
+
+VISUAL IDENTITY:
+
+Create an original hero composition.
+
+One side should emphasize strong typography
+and professional identity.
+
+The other side should feature an elegant,
+interactive statistical visualization.
+
+The visualization must feel like a carefully
+designed scientific instrument.
+
+It must not look like a generic business dashboard.
+
+Possible visual concepts:
+
+- Dynamic scatter plot
+- Statistical distribution
+- Interactive data network
+- Animated analytical curves
+- Abstract mathematical visualization
+
+Animations must be subtle and meaningful.
+
+Use realistic rendering and smooth transitions.
+
+IMPORTANT:
+
+If the visualization uses illustrative sample data,
+clearly label it as a demonstration.
+
+Never display invented professional results
+as real achievements.
+
+==================================================
+4. PROFESSIONAL PROFILE
+==================================================
+
+Create a premium "À propos" section.
+
+Use the attached CV to build an accurate
+professional biography.
+
+Highlight:
+
+- Statistical expertise
+- Academic distinction
+- Data quality and reliability
+- Quantitative analysis
+- Survey design
+- Data collection
+- Statistical consulting
+- Monitoring and evaluation
+- Leadership and professional engagement
+
+Include a professional portrait area.
+
+The portrait must be replaceable from the admin dashboard.
+
+DO NOT generate a fictional photograph representing Ronel.
+
+Use an elegant placeholder until an authentic portrait
+is provided.
+
+Make this section visually engaging without turning
+it into a wall of text.
+
+==================================================
+5. INTERACTIVE DATA LAB
+==================================================
+
+Create a dedicated section named:
+
+"Data Lab"
+
+This section should showcase statistical thinking
+and data visualization capabilities.
+
+It must become one of the distinctive features
+of the portfolio.
+
+Include interactive visualizations such as:
+
+1. Statistical distributions
+2. Correlation analysis
+3. Time-series exploration
+4. Demographic data analysis
+5. Comparative statistics
+
+Use a professional data visualization library
+such as Apache ECharts or Recharts.
+
+VISUALIZATION REQUIREMENTS:
+
+- Clear legends
+- Interactive tooltips
+- Accessible colors
+- Responsive charts
+- Filters
+- Meaningful axes
+- Data source indicators
+- Smooth interactions
+- Export functionality where useful
+
+DATA INTEGRITY:
+
+Do not invent real-world statistical findings.
+
+Until actual datasets are available, use explicitly
+identified demonstration datasets.
+
+The admin should later be able to upload real datasets.
+
+Support CSV and JSON imports at minimum.
+
+Validate uploaded data before displaying charts.
+
+Where applicable, allow chart configurations
+to be saved and reused.
+
+REAL-TIME FUNCTIONALITY:
+
+Support automatic chart updates when a legitimate
+live data source is configured.
+
+Clearly distinguish between:
+
+- Static datasets
+- Demonstration datasets
+- Periodically refreshed datasets
+- Connected real-time datasets
+
+Do not simulate live professional data and present
+it as authentic.
+
+Display last-update timestamps when relevant.
+
+==================================================
+6. PROJECT PORTFOLIO
+==================================================
+
+Create a sophisticated project gallery.
+
+VERY IMPORTANT:
+
+Ronel has not yet provided his project portfolio.
+
+Therefore, the system must be designed to support
+future project additions without requiring code changes.
+
+Do not fabricate projects.
+
+PUBLIC PROJECT PAGE:
+
+Create an elegant gallery featuring:
+
+- Project cover image
+- Project title
+- Short description
+- Category
+- Technologies used
+- Publication date, when known
+- Project details button
+
+Add filtering by category.
+
+Possible categories:
+
+- Analyse statistique
+- Data Visualization
+- Études démographiques
+- Traitement de données
+- Recherche
+- Suivi-évaluation
+- Consulting
+
+PROJECT DETAIL PAGES:
+
+Each project should have its own professional case study.
+
+Suggested structure:
+
+1. Project overview
+2. Context and problem
+3. Objectives
+4. Methodology
+5. Tools and technologies
+6. Data analysis
+7. Visualizations
+8. Results
+9. Key insights
+10. Conclusion
+
+Only display sections containing actual information.
+
+Support:
+
+- Images
+- Charts
+- Tables
+- Documents
+- External links
+- PDF reports
+- Supporting media
+
+EMPTY STATE:
+
+Until projects are added, display a beautifully designed,
+honest and intentional empty state.
+
+No fake projects.
+
+==================================================
+7. INTEGRATED PROFESSIONAL BLOG
+==================================================
+
+Build a complete blogging experience.
+
+The blog should feel like a professional
+scientific publication.
+
+Possible editorial categories:
+
+- Statistiques
+- Science des données
+- Démographie
+- Recherche
+- Méthodologie
+- Analyse quantitative
+- Visualisation de données
+- Réflexions professionnelles
+
+BLOG FEATURES:
+
+- Article listing
+- Featured articles
+- Categories
+- Search
+- Article detail pages
+- Author information
+- Reading time
+- Publication date
+- Article tags
+- Related articles
+- Social sharing
+- Reading progress indicator
+- SEO metadata
+
+ARTICLE EDITOR:
+
+The administration interface must include
+a comfortable content editor.
+
+Support:
+
+- Structured headings
+- Rich text
+- Images
+- Tables
+- Code blocks
+- Mathematical expressions
+- Embedded charts
+- Draft saving
+- Preview
+- Publication scheduling
+
+Use a reliable rich-text editor.
+
+The writing experience should be simple
+and professional.
+
+Do not generate fictional articles.
+
+==================================================
+8. EDUCATION AND EXPERIENCE
+==================================================
+
+Build visually refined sections presenting
+Ronel's academic and professional journey.
+
+Use information extracted from the attached CV.
+
+ACADEMIC INFORMATION:
+
+ENEAM
+Université d'Abomey-Calavi
+
+Licence en Statistiques Démographiques et Sociales
+2023–2026
+
+Major de promotion 2026, as supplied by the client.
+
+Also include his scientific secondary education
+where appropriate.
+
+PROFESSIONAL EXPERIENCE:
+
+Use the exact roles, organizations and dates
+provided in the CV.
+
+Include:
+
+- Independent statistical consulting
+- Loterie Nationale du Bénin
+- Direction Générale de l'Évaluation
+  et de l'Observation du Changement Social
+
+LEADERSHIP:
+
+Highlight his experience as Secretary General
+of the Association des Étudiants Statisticiens
+de l'ENEAM.
+
+Display experiences through a clean,
+responsive timeline.
+
+Avoid overly decorative timeline designs.
+
+==================================================
+9. SKILLS AND CERTIFICATIONS
+==================================================
+
+Create a premium skills section.
+
+Organize skills logically.
+
+STATISTICAL ANALYSIS:
+
+- SPSS
+- Stata
+- R
+- SPAD
+- EViews
+- Excel
+
+PROGRAMMING:
+
+- Python
+
+DATA COLLECTION:
+
+- KoboCollect
+- CSPro
+- Google Forms
+
+PROFESSIONAL COMPETENCIES:
+
+- Data cleaning
+- Data quality control
+- Statistical analysis
+- Survey design
+- Data visualization
+- Monitoring and evaluation
+- Reporting
+
+CERTIFICATIONS:
+
+Extract certifications from the CV.
+
+Display institution, certification name
+and supporting evidence when available.
+
+IMPORTANT:
+
+Do not invent skill percentages.
+
+Avoid arbitrary progress bars such as
+"Python 95%" without reliable measurements.
+
+Prefer meaningful categories and descriptions.
+
+==================================================
+10. SECURE ADMINISTRATION DASHBOARD
+==================================================
+
+THIS IS A CRITICAL REQUIREMENT.
+
+Build a real content administration interface.
+
+The owner must be able to manage the entire website
+without modifying source code.
+
+ADMIN ROUTE:
+
+/admin
+
+Provide a secure authentication system.
+
+Public users must never access administration
+features without authorization.
+
+ADMINISTRATIVE FEATURES:
+
+A. Dashboard Overview
+
+Display:
+
+- Total published projects
+- Total published articles
+- Draft content
+- Recent activity
+- Relevant website statistics when analytics
+  are properly configured
+
+B. Project Management
+
+- Add projects
+- Edit projects
+- Delete projects
+- Upload project images
+- Upload associated documents
+- Organize projects by category
+- Create case studies
+- Save drafts
+- Publish/unpublish projects
+- Select featured projects
+- Reorder portfolio content
+
+C. Blog Management
+
+- Create articles
+- Edit articles
+- Delete articles
+- Manage drafts
+- Publish articles
+- Schedule publications
+- Upload images
+- Manage categories and tags
+- Preview articles
+
+D. Profile Management
+
+- Edit biography
+- Update profile photograph
+- Update professional headline
+- Add achievements
+- Manage professional experience
+- Manage certifications
+- Update skills
+- Replace downloadable CV
+
+E. Data Lab Management
+
+- Upload datasets
+- Manage chart configurations
+- Create visualizations
+- Delete datasets
+- Configure refresh settings
+- Manage data source descriptions
+- Control chart visibility
+
+F. Media Library
+
+Create a centralized media management interface.
+
+Support:
+
+- Image uploads
+- File uploads
+- File deletion
+- File replacement
+- Basic asset organization
+
+G. Website Settings
+
+Allow the administrator to manage:
+
+- Contact information
+- Social media links
+- Website metadata
+- Navigation content where appropriate
+- Featured sections
+- Footer information
+
+ADMIN UX:
+
+The dashboard must be modern, intuitive
+and responsive.
+
+It should feel like a professional content
+management application.
+
+Do not simply create a visual dashboard
+without working functionality.
+
+Every visible action must work.
+
+==================================================
+11. DATA PERSISTENCE AND BACKEND
+==================================================
+
+Build a real full-stack architecture.
+
+Do not store important application data
+only in localStorage.
+
+Use a proper persistent database.
+
+Recommended approach:
+
+Frontend:
+React + TypeScript
+
+Styling:
+Tailwind CSS
+
+UI Components:
+A consistent accessible component system
+
+Backend:
+Secure server-side application logic
+
+Database:
+Firebase Firestore or a suitable persistent
+database supported by the chosen environment
+
+Authentication:
+Firebase Authentication or an equivalent
+secure authentication solution
+
+Storage:
+Secure persistent file storage
+
+Data Visualizations:
+Apache ECharts or Recharts
+
+Choose a coherent architecture and keep
+technologies consistent.
+
+Avoid unnecessary dependencies.
+
+Organize the project into reusable components,
+features, services and data-access layers.
+
+Use environment variables for configuration.
+
+Never expose privileged credentials.
+
+SECURITY REQUIREMENTS:
+
+- Secure authentication
+- Protected admin routes
+- Server-side authorization
+- Input validation
+- Secure file uploads
+- Appropriate database access rules
+- Protection against common web vulnerabilities
+- Safe authentication session handling
+
+Do not rely solely on hidden interface elements
+to protect admin functionality.
+
+If an external database or authentication service
+requires configuration, implement the integration
+and clearly identify the required credentials.
+
+Do not fake backend functionality.
+
+==================================================
+12. CONTACT AND CONSULTING
+==================================================
+
+Create a highly professional contact section.
+
+Purpose:
+
+Allow recruiters, researchers, institutions
+and potential clients to contact Ronel.
+
+Include:
+
+- Contact form
+- Professional email
+- Relevant professional links
+- Location
+- Optional consulting inquiry category
+
+Suggested inquiry categories:
+
+- Analyse statistique
+- Traitement de données
+- Accompagnement de recherche
+- Collecte de données
+- Suivi-évaluation
+- Collaboration professionnelle
+
+Contact form must include:
+
+- Name
+- Email
+- Subject
+- Message
+- Submission feedback
+- Validation
+- Spam protection
+
+Use a real configured message delivery mechanism.
+
+Do not create a fake success message.
+
+Only publish personal contact details
+approved for public display.
+
+==================================================
+13. MOTION AND INTERACTIONS
+==================================================
+
+Every animation must have a purpose.
+
+Create smooth, restrained interactions.
+
+Examples:
+
+- Elegant page transitions
+- Subtle scroll reveals
+- Responsive hover states
+- Animated chart interactions
+- Refined navigation transitions
+- Smooth theme switching
+- Functional loading indicators
+
+Avoid exaggerated motion.
+
+Respect prefers-reduced-motion.
+
+Performance and clarity are more important
+than animation complexity.
+
+==================================================
+14. SEO AND PROFESSIONAL QUALITY
+==================================================
+
+Implement:
+
+- Semantic HTML
+- Descriptive page titles
+- SEO metadata
+- Open Graph metadata
+- Sitemap
+- Robots configuration
+- Structured data where appropriate
+- Accessible navigation
+- Keyboard accessibility
+- Responsive image handling
+- Image optimization
+- Lazy loading
+- Good contrast
+- Meaningful alternative text
+- Error handling
+- Loading states
+- Appropriate empty states
+
+The website must work beautifully on:
+
+- Smartphones
+- Tablets
+- Laptops
+- Large desktop screens
+
+French must be the default language.
+
+Structure the application to support English
+as a second language.
+
+Do not rely on browser translation as
+the multilingual architecture.
+
+==================================================
+15. ARCHITECTURAL EXCELLENCE
+==================================================
+
+Use professional engineering standards.
+
+- Clean project organization
+- Reusable components
+- Strong TypeScript typing
+- Separation of concerns
+- Maintainable styling
+- No duplicated business logic
+- Centralized configuration
+- Appropriate error boundaries
+- Robust form validation
+- Consistent naming conventions
+- Secure data access
+- Sensible performance optimization
+
+Avoid creating a monolithic application file.
+
+Avoid placeholder implementations presented
+as completed features.
+
+Avoid dead buttons and non-functional interfaces.
+
+Provide appropriate data models for:
+
+- Profile
+- Projects
+- Articles
+- Categories
+- Skills
+- Certifications
+- Experiences
+- Datasets
+- Visualizations
+- Media
+- Contact messages
+- Website settings
+
+==================================================
+16. REQUIRED PAGES
+==================================================
+
+PUBLIC WEBSITE:
+
+/
+Home
+
+/a-propos
+Professional biography
+
+/projets
+Project gallery
+
+/projets/:slug
+Individual project case study
+
+/data-lab
+Interactive statistical visualizations
+
+/blog
+Articles
+
+/blog/:slug
+Individual article
+
+/parcours
+Education and professional experience
+
+/contact
+Contact page
+
+Private administration section:
+
+/admin
+Dashboard
+
+/admin/projets
+Project management
+
+/admin/articles
+Blog management
+
+/admin/donnees
+Dataset and visualization management
+
+/admin/medias
+Media management
+
+/admin/profil
+Profile and CV management
+
+/admin/parametres
+Website settings
+
+Implement appropriate navigation
+between all pages.
+
+==================================================
+17. CONTENT INTEGRITY
+==================================================
+
+The attached CV is the source of truth
+for factual professional information.
+
+Client-supplied distinction:
+Major de promotion ENEAM 2026.
+
+Do not invent:
+
+- Statistical achievements
+- Project results
+- Clients
+- Testimonials
+- Awards
+- Employment history
+- University distinctions
+- Professional metrics
+- Blog articles
+- Academic publications
+
+Where information is unavailable,
+create editable content structures.
+
+Never confuse demonstration content
+with real professional achievements.
+
+==================================================
+18. FINAL QUALITY REQUIREMENTS
+==================================================
+
+Before considering the project complete:
+
+Verify the navigation.
+
+Verify responsive layouts.
+
+Verify accessible interactions.
+
+Verify the admin authentication flow.
+
+Verify CRUD operations for projects.
+
+Verify CRUD operations for articles.
+
+Verify that content persists after page reloads.
+
+Verify image and document uploads.
+
+Verify draft and publishing functionality.
+
+Verify the contact form.
+
+Verify data visualization functionality.
+
+Verify empty, loading and error states.
+
+Verify dark and light themes.
+
+Verify that fictional content is not presented
+as authentic professional information.
+
+Fix any identified issues.
+
+==================================================
+19. EXECUTION INSTRUCTIONS
+==================================================
+
+Do not produce only an architectural explanation.
+
+Build the actual application.
+
+Start by creating a coherent and visually exceptional
+design system.
+
+Then implement the complete public-facing experience.
+
+Proceed with the administration interface,
+database integration and functional workflows.
+
+Maintain consistency throughout implementation.
+
+Prioritize:
+
+1. Visual excellence
+2. Functional reliability
+3. Factual accuracy
+4. Maintainability
+5. Security
+6. Performance
+7. Accessibility
+
+When external service configuration is required,
+identify exactly what is missing.
+
+Do not claim that untested features work.
+
+The final result must feel like a carefully engineered,
+premium professional website.
+
+This is a serious digital identity for a distinguished
+young statistician, not an experimental student project.
+
+Build something worthy of his professional ambitions.
+
+BEGIN IMPLEMENTATION.
+
+💎 Trois décisions qui feront vraiment la différence
+
+1. Un Data Lab qui sert sa crédibilité
+
+Les visualisations ne doivent pas être simplement décoratives. Elles doivent démontrer sa capacité à analyser et à expliquer des données.
+
+2. Un portfolio évolutif
+
+Même sans avoir reçu ses projets, il faut construire dès maintenant toute l'architecture pour les ajouter depuis l'administration.
+
+3. Une séparation claire entre vitrine et administration
+
+Le public voit une expérience premium. Ronel dispose d'un véritable outil pour administrer ses réalisations, publications, compétences et données.
+
+🎯 Mon conseil
+
+Ne cherche pas à tout faire reposer uniquement sur le premier résultat de Google AI Studio.
+
+Fais générer la base complète avec ce prompt, puis travaille progressivement la qualité du design et les fonctionnalités.
+
+Le changement principal que j'ai apporté à ton idée, c'est de passer d'une demande de « beau portfolio avec graphiques » à un véritable cahier des charges produit, avec une identité visuelle précise, une architecture cohérente, des données persistantes et des critères de qualité vérifiables.
+
+L'objectif : quand un recruteur, un directeur d'institution ou un responsable de cabinet de conseil ouvre le portfolio de Ronel, il doit immédiatement percevoir son sérieux, ses compétences et son potentiel.
