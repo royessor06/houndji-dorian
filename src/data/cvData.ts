@@ -46,8 +46,8 @@ export const INITIAL_PROFILE: ProfileConfig = {
     'Secretary General of the ENEAM Association of Statistics Students (ASSES)',
   ],
   languages: [
-    { nameFr: 'Français', nameEn: 'French', levelFr: 'Courant', levelEn: 'Fluent' },
-    { nameFr: 'Fon', nameEn: 'Fon', levelFr: 'Langue maternelle', levelEn: 'Native' },
+    { nameFr: 'Français', nameEn: 'French', levelFr: 'Langue maternelle', levelEn: 'Native' },
+    { nameFr: 'Fon', nameEn: 'Fon', levelFr: 'Courant', levelEn: 'Fluent' },
     {
       nameFr: 'Anglais',
       nameEn: 'English',
