@@ -33,9 +33,39 @@ const NAV_ITEMS = [
 ];
 
 export function AdminLayout() {
-  const { user, authReady, isAdmin, authError, signInWithGoogle, logout } = useAuth();
+  const {
+    user,
+    authReady,
+    isAdmin,
+    authError,
+    popupBlocked,
+    signInWithGoogle,
+    signInWithGoogleRedirect,
+    logout,
+  } = useAuth();
   const { theme, toggleTheme } = useTheme();
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [signingIn, setSigningIn] = useState(false);
+
+  const handleSignIn = async () => {
+    if (signingIn) return;
+    setSigningIn(true);
+    try {
+      await signInWithGoogle();
+    } finally {
+      setSigningIn(false);
+    }
+  };
+
+  const handleRedirectSignIn = async () => {
+    if (signingIn) return;
+    setSigningIn(true);
+    try {
+      await signInWithGoogleRedirect();
+    } finally {
+      setSigningIn(false);
+    }
+  };
 
   if (!authReady) {
     return (
@@ -71,20 +101,41 @@ export function AdminLayout() {
           )}
 
           {authError && (
-            <p role="alert" className="text-xs text-rose-600 dark:text-rose-400">
+            <div
+              role="alert"
+              className="rounded-lg border border-rose-500/40 bg-rose-500/10 p-3.5 text-xs text-rose-700 dark:text-rose-300 leading-relaxed"
+            >
               {authError}
-            </p>
+            </div>
           )}
 
           <div className="space-y-3">
             {!user ? (
-              <button
-                type="button"
-                onClick={() => void signInWithGoogle()}
-                className="w-full py-2.5 px-4 rounded-lg bg-[#0284C7] dark:bg-[#38BDF8] text-white dark:text-[#080D19] text-sm font-medium hover:opacity-90 transition-opacity"
-              >
-                Se connecter avec Google
-              </button>
+              <>
+                <button
+                  type="button"
+                  disabled={signingIn}
+                  onClick={() => void handleSignIn()}
+                  className="w-full py-2.5 px-4 rounded-lg bg-[#0284C7] dark:bg-[#38BDF8] text-white dark:text-[#080D19] text-sm font-medium hover:opacity-90 disabled:opacity-60 transition-opacity"
+                >
+                  {signingIn ? 'Connexion en cours…' : 'Se connecter avec Google'}
+                </button>
+                {popupBlocked && (
+                  <div className="space-y-2 pt-1">
+                    <button
+                      type="button"
+                      disabled={signingIn}
+                      onClick={() => void handleRedirectSignIn()}
+                      className="w-full py-2.5 px-4 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-60 transition-colors"
+                    >
+                      Continuer par redirection (sans pop-up)
+                    </button>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
+                      Sur téléphone, ouvrez le lien directement dans Chrome ou Safari (pas dans WhatsApp) et autorisez les pop-ups.
+                    </p>
+                  </div>
+                )}
+              </>
             ) : (
               <button
                 type="button"
