@@ -74,7 +74,6 @@ export async function testConnection(): Promise<void> {
 }
 
 export const ADMIN_EMAIL_ALLOWLIST = [
-  'savyroyessor@gmail.com',
   'houndjidorian2006@gmail.com',
 ];
 

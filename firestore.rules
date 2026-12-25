@@ -31,11 +31,8 @@ service cloud.firestore {
     }
 
     function isAdmin() {
-      return isVerifiedUser() && (
-        request.auth.token.email == 'savyroyessor@gmail.com'
-        || request.auth.token.email == 'houndjidorian2006@gmail.com'
-        || exists(/databases/$(database)/documents/admins/$(request.auth.uid))
-      );
+      return isVerifiedUser()
+        && request.auth.token.email == 'houndjidorian2006@gmail.com';
     }
 
     function isOptionalString(data, key, maxLen) {

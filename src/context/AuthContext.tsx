@@ -7,8 +7,7 @@ import {
   signOut,
   User,
 } from 'firebase/auth';
-import { doc, getDoc } from 'firebase/firestore';
-import { auth, db, googleProvider, isAllowlistedAdminEmail } from '../lib/firebase';
+import { auth, googleProvider, isAllowlistedAdminEmail } from '../lib/firebase';
 
 interface AuthContextValue {
   user: User | null;
@@ -78,20 +77,8 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
         return;
       }
 
-      if (isAllowlistedAdminEmail(nextUser.email)) {
-        setIsAdmin(true);
-        setAuthReady(true);
-        return;
-      }
-
-      try {
-        const adminDoc = await getDoc(doc(db, 'admins', nextUser.uid));
-        setIsAdmin(adminDoc.exists());
-      } catch {
-        setIsAdmin(false);
-      } finally {
-        setAuthReady(true);
-      }
+      setIsAdmin(isAllowlistedAdminEmail(nextUser.email));
+      setAuthReady(true);
     });
     return () => unsubscribe();
   }, []);
